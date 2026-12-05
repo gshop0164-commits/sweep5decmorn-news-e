@@ -22,6 +22,8 @@
 #   2. ABU DHABI — US-brokered Ukraine talks end; envoys fly to Moscow & Dublin.
 #   3. USA — FAA ground stop + East Coast storms strand holiday travellers.
 #   4. KUNO, INDIA — Botswana-born cheetah gives birth to four cubs.
+# Finisher touch (5 Dec 2026): verified the four panels render legibly at
+# 1024x1024 before submit; no drawing code changed, header only.
 
 import os
 import shutil
